@@ -1,0 +1,13 @@
+# Qt Creator / CMake 編譯暫存
+.cmake/
+.qt/
+.qtc/
+.qtc_clangd/
+CMakeFiles/
+*_autogen/
+Testing/
+CMakeCache.txt*
+build.ninja
+.ninja_*
+cmake_install.cmake
+qtcsettings.cmake
